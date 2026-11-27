@@ -29,6 +29,7 @@ import com.moguang.ctnhbio.client.renderer.LivingMetaMachineBERProvider;
 import org.apache.commons.lang3.function.TriFunction;
 import org.jetbrains.annotations.NotNull;
 import tech.vixhentx.mcmod.ctnhlib.registrate.CNRegistrate;
+import tech.vixhentx.mcmod.ctnhlib.registrate.CTNHCopyright;
 import tech.vixhentx.mcmod.ctnhlib.registrate.builders.CTNHMachineBuilder;
 import tech.vixhentx.mcmod.ctnhlib.registrate.builders.CTNHMultiblockMachineBuilder;
 
@@ -41,7 +42,7 @@ import javax.annotation.ParametersAreNonnullByDefault;
 public class CBRegistrate extends CNRegistrate {
 
     protected CBRegistrate() {
-        super(CTNHBio.MODID);
+        super(CTNHBio.MODID, new CTNHCopyright("Bio", 0xFA918A, 0xF67670, 0xDB4B4C));
     }
 
     public static CBRegistrate create() {
